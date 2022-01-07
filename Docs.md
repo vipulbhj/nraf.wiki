@@ -27,7 +27,7 @@ You can find the parameters in `req.params`, for example `req.params.userId` wil
 `/greet?message="Hello World"` represents url with query parameters, which you can get in `req.query` object, so to get the message, you can do `req.query.message`.
 
 If you are create resource urls for post data, you can access that using `req.body`, for example sending some payload like
-```json
+```js
 {
   id: 2,
   content: "Hello"
